@@ -58,9 +58,8 @@ stop-gaming/
 │   │   ├── references/         # Deep framework guides
 │   │   └── templates/          # Assessment, check-in & emergency cards
 │   └── stop-gaming/            # [Parents Edition] 戒游戏家长助手 (Roadmap)
-├── tools/                      # Build & automation scripts
-│   └── package-skills.sh       # WorkBuddy skill packaging tool
-└── docs/                       # Research, WHO diagnostic tables, assets
+└── tools/                      # Build & automation scripts
+    └── package-skills.sh       # WorkBuddy skill packaging tool
 ```
 
 ---

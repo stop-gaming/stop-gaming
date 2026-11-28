@@ -55,9 +55,8 @@ stop-gaming/
 │   │   ├── references/         # 利弊分析、替代活动、复发应对协议
 │   │   └── templates/          # 16级评测表、5分钟急救卡、每日打卡
 │   └── stop-gaming/            # [家长救助版] 戒游戏家长助手 (Roadmap)
-├── tools/                      # 构建与打包脚本
-│   └── package-skills.sh       # WorkBuddy Skill 一键打包脚本
-└── docs/                       # 延伸资料、量表与研究素材
+└── tools/                      # 构建与打包脚本
+    └── package-skills.sh       # WorkBuddy Skill 一键打包脚本
 ```
 
 ---
