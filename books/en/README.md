@@ -13,4 +13,4 @@ This directory hosts the English theoretical framework, translations, and execut
 ## Read the Book
 
 📖 **Read the Full English Translation**: [**Scientific Gaming Detox: The Toxic Gaming Plan**](how-to-quit-gaming.md)  
-🌏 **Other Languages**: [**中文原著 (Chinese)**](../zh/how-to-quit-gaming.md) | [**日本語版 (Japanese)**](../ja/how-to-quit-gaming.md)
+🌏 **Other Languages**: [**中文原著 (Chinese)**](../zh/how-to-quit-gaming.md) | [**日本語版 (Japanese)**](../ja/how-to-quit-gaming.md) | [**Русский перевод (Russian)**](../ru/how-to-quit-gaming.md)
