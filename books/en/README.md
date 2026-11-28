@@ -10,4 +10,6 @@ This directory hosts the English theoretical framework, translations, and execut
   - **Du (Reading, Earning, Loving)**: Cultivating intrinsic discipline, intellectual depth, economic sovereignty, and authentic human connection.
   - **Ji (Planned Gaming)**: Strict, transparent scheduling with frequent status reporting to the mastermind.
 
-*(Full English translation and executive summary are currently in preparation.)*
+## Read the Book
+
+📖 **Read the Full English Translation**: [**Scientific Gaming Detox: The Toxic Gaming Plan**](how-to-quit-gaming.md)

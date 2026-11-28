@@ -9,7 +9,7 @@
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](CONTRIBUTING.md)
 [![GitHub stars](https://img.shields.io/github/stars/stop-gaming/stop-gaming?style=social)](https://github.com/stop-gaming/stop-gaming)
 
-[**English**](README.md) | [**简体中文 (Chinese Docs)**](README.zh-CN.md) | [**阅读电子书 (E-Book)**](books/zh/how-to-quit-gaming.md) | [**戒游戏网**](https://www.jieyouxi.com)
+[**English**](README.md) | [**简体中文 (Chinese Docs)**](README.zh-CN.md) | [**Read E-Book (English)**](books/en/how-to-quit-gaming.md) | [**阅读电子书 (中文)**](books/zh/how-to-quit-gaming.md) | [**戒游戏网**](https://www.jieyouxi.com)
 
 ---
 
@@ -21,7 +21,7 @@ Video game dependency and behavioral gaming disorder have affected millions of t
 
 **Stop Gaming (Toxic Gaming Plan / 毒玩计划)** is an open-source, evidence-based behavioral detox framework created by veteran full-stack developer and former hardcore gamer **Zhang Jian (张健)**. Combining empirical neuroscience, behavioral economics, and AI conversational agents, this repository provides:
 
-1. 📘 **Full Theoretical Framework**: The original treatise *Scientific Gaming Detox: The Toxic Gaming Plan* ([《科学地戒游戏——毒玩计划》](books/zh/how-to-quit-gaming.md)).
+1. 📘 **Full Theoretical Framework**: The original treatise *Scientific Gaming Detox: The Toxic Gaming Plan* ([English E-Book](books/en/how-to-quit-gaming.md) | [《科学地戒游戏——毒玩计划》](books/zh/how-to-quit-gaming.md)).
 2. 🤖 **AI Coaching Skills**: Ready-to-deploy WorkBuddy / Claude / Coze / Dify skills for players and parents.
 3. 📊 **Diagnostic Tools**: 16-level WHO Gaming Disorder assessment, dopamine replacement matrix, and relapse emergency protocols.
 
@@ -50,7 +50,9 @@ stop-gaming/
 ├── books/                      # Full text & frameworks
 │   ├── zh/                     # 《科学地戒游戏——毒玩计划》中文全书
 │   │   └── how-to-quit-gaming.md
-│   └── en/                     # English summaries and translations (WIP)
+│   └── en/                     # English translation & framework
+│       ├── README.md
+│       └── how-to-quit-gaming.md
 ├── skills/                     # WorkBuddy & AI Agent Skills
 │   ├── quit-gaming/            # [Player Edition] 科学地戒游戏——毒玩计划
 │   │   ├── SKILL.md            # Agent system prompt & metadata
@@ -77,7 +79,7 @@ stop-gaming/
 
 ### 2. Standalone Agent (Claude, Cursor, Ollama, Dify)
 - Simply point your agent's system instructions to `skills/quit-gaming/SKILL.md`.
-- Mount `skills/quit-gaming/references/` and `books/zh/how-to-quit-gaming.md` as contextual knowledge.
+- Mount `skills/quit-gaming/references/` and `books/en/how-to-quit-gaming.md` (or `books/zh/how-to-quit-gaming.md`) as contextual knowledge.
 
 ---
 
@@ -100,7 +102,7 @@ Our framework quantifies gaming dependency based on weekly gaming hours:
 
 - [x] Open-source Chinese book: 《科学地戒游戏——毒玩计划》
 - [x] Release Player Detox Coach Skill (`quit-gaming` v1.0.1) for WorkBuddy
-- [ ] English translation of full theoretical chapters (`books/en/`)
+- [x] English translation of full theoretical treatise ([books/en/how-to-quit-gaming.md](books/en/how-to-quit-gaming.md))
 - [ ] Parents Intervention Coach Skill (`stop-gaming`)
 - [ ] Web-based interactive self-assessment calculator on [jieyouxi.com](https://www.jieyouxi.com) / [quitgaming.com](https://www.quitgaming.com)
 
