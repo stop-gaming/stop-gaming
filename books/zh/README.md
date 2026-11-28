@@ -5,7 +5,7 @@
 ## 目录索引
 
 - [how-to-quit-gaming.md](./how-to-quit-gaming.md) : 《科学地戒游戏——毒玩计划》全书 Markdown 完整版
-- 🌏 **多语言译本**：[**English Translation**](../en/how-to-quit-gaming.md) | [**日本語版 (Japanese)**](../ja/how-to-quit-gaming.md) | [**Русский перевод (Russian)**](../ru/how-to-quit-gaming.md)
+- 🌏 **多语言译本**：[**English Translation**](../en/how-to-quit-gaming.md) | [**日本語版 (Japanese)**](../ja/how-to-quit-gaming.md) | [**Русский перевод (Russian)**](../ru/how-to-quit-gaming.md) | [**Versão em Português**](../pt/how-to-quit-gaming.md)
 
 ## 核心理论精要：张健“毒玩计划”与“制毒机”三核心
 

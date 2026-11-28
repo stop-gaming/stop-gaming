@@ -7,7 +7,7 @@
 [![WorkBuddy Compatible](https://img.shields.io/badge/WorkBuddy-Compatible-success.svg)](https://open.workbuddy.cn)
 [![GitHub stars](https://img.shields.io/github/stars/stop-gaming/stop-gaming?style=social)](https://github.com/stop-gaming/stop-gaming)
 
-[**English**](README.md) | [**简体中文**](README.zh-CN.md) | [**日本語**](README.ja.md) | [**Русский**](README.ru.md) | [**Read E-Book (En)**](books/en/how-to-quit-gaming.md) | [**中文原著**](books/zh/how-to-quit-gaming.md) | [**書籍を読む (日)**](books/ja/how-to-quit-gaming.md) | [**Книга (Ру)**](books/ru/how-to-quit-gaming.md)
+[**English**](README.md) | [**简体中文**](README.zh-CN.md) | [**日本語**](README.ja.md) | [**Русский**](README.ru.md) | [**Português**](README.pt.md) | [**Read E-Book (En)**](books/en/how-to-quit-gaming.md) | [**中文原著**](books/zh/how-to-quit-gaming.md) | [**書籍を読む (日)**](books/ja/how-to-quit-gaming.md) | [**Книга (Ру)**](books/ru/how-to-quit-gaming.md) | [**Livro (Pt)**](books/pt/how-to-quit-gaming.md)
 
 ---
 
@@ -19,7 +19,7 @@ Video game dependency and behavioral gaming disorder have affected millions of t
 
 **Stop Gaming (Toxic Gaming Plan / 毒玩计划)** is an open-source, evidence-based behavioral detox framework created by veteran full-stack developer and former hardcore gamer **Zhang Jian (张健)**. Combining empirical neuroscience, behavioral economics, and AI conversational agents, this repository provides:
 
-1. 📘 **Full Theoretical Framework**: The original treatise *Scientific Gaming Detox: The Toxic Gaming Plan* ([English E-Book](books/en/how-to-quit-gaming.md) | [中文原著](books/zh/how-to-quit-gaming.md) | [日本語版](books/ja/how-to-quit-gaming.md) | [Русский перевод](books/ru/how-to-quit-gaming.md)).
+1. 📘 **Full Theoretical Framework**: The original treatise *Scientific Gaming Detox: The Toxic Gaming Plan* ([English E-Book](books/en/how-to-quit-gaming.md) | [中文原著](books/zh/how-to-quit-gaming.md) | [日本語版](books/ja/how-to-quit-gaming.md) | [Русский перевод](books/ru/how-to-quit-gaming.md) | [Versão em Português](books/pt/how-to-quit-gaming.md)).
 2. 🤖 **AI Coaching Skills**: Ready-to-deploy WorkBuddy / Claude / Coze / Dify skills for players and parents.
 3. 📊 **Diagnostic Tools**: 16-level WHO Gaming Disorder assessment, dopamine replacement matrix, and relapse emergency protocols.
 
@@ -46,7 +46,8 @@ stop-gaming/
 ├── README.md                   # English Master README (SEO & Overview)
 ├── README.zh-CN.md             # 中文官方文档与使用指南
 ├── README.ja.md                # 日本語ドキュメントと導入ガイド
-├── README.ru.md                # Документация на русском языке (SEO & Guide)
+├── README.ru.md                # Документация на русском языке
+├── README.pt.md                # Documentação em português (SEO & Guide)
 ├── books/                      # Full text & frameworks
 │   ├── zh/                     # 《科学地戒游戏——毒玩计划》中文全书
 │   │   └── how-to-quit-gaming.md
@@ -56,7 +57,10 @@ stop-gaming/
 │   ├── ja/                     # 日本語翻訳版 (科学的にゲームをやめる方法)
 │   │   ├── README.md
 │   │   └── how-to-quit-gaming.md
-│   └── ru/                     # Русский перевод (Как научно бросить играть в видеоигры)
+│   ├── ru/                     # Русский перевод (Как научно бросить играть в видеоигры)
+│   │   ├── README.md
+│   │   └── how-to-quit-gaming.md
+│   └── pt/                     # Tradução em português (Como Parar de Jogar Cientificamente)
 │       ├── README.md
 │       └── how-to-quit-gaming.md
 ├── skills/                     # WorkBuddy & AI Agent Skills
@@ -110,8 +114,9 @@ Our framework quantifies gaming dependency based on weekly gaming hours:
 - [x] English translation of full theoretical treatise ([books/en/how-to-quit-gaming.md](books/en/how-to-quit-gaming.md))
 - [x] Japanese translation of full theoretical treatise ([books/ja/how-to-quit-gaming.md](books/ja/how-to-quit-gaming.md))
 - [x] Russian translation of full theoretical treatise ([books/ru/how-to-quit-gaming.md](books/ru/how-to-quit-gaming.md))
+- [x] Portuguese translation of full theoretical treatise ([books/pt/how-to-quit-gaming.md](books/pt/how-to-quit-gaming.md))
 - [ ] Parents Intervention Coach Skill (`stop-gaming`)
-- [ ] Multilingual AI Coaches (English, Japanese, Russian)
+- [ ] Multilingual AI Coaches (English, Japanese, Russian, Portuguese)
 - [ ] Web-based interactive self-assessment calculator on [jieyouxi.com](https://www.jieyouxi.com) / [quitgaming.com](https://www.quitgaming.com)
 
 ---

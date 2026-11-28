@@ -6,7 +6,7 @@
 [![WorkBuddy 兼容](https://img.shields.io/badge/WorkBuddy-认证兼容-success.svg)](https://open.workbuddy.cn)
 [![GitHub stars](https://img.shields.io/github/stars/stop-gaming/stop-gaming?style=social)](https://github.com/stop-gaming/stop-gaming)
 
-[**English**](README.md) | [**简体中文**](README.zh-CN.md) | [**日本語**](README.ja.md) | [**Русский**](README.ru.md) | [**阅读电子书 (中文)**](books/zh/how-to-quit-gaming.md) | [**English E-Book**](books/en/how-to-quit-gaming.md) | [**日本語版**](books/ja/how-to-quit-gaming.md) | [**Русский перевод**](books/ru/how-to-quit-gaming.md)
+[**English**](README.md) | [**简体中文**](README.zh-CN.md) | [**日本語**](README.ja.md) | [**Русский**](README.ru.md) | [**Português**](README.pt.md) | [**阅读电子书 (中文)**](books/zh/how-to-quit-gaming.md) | [**English E-Book**](books/en/how-to-quit-gaming.md) | [**日本語版**](books/ja/how-to-quit-gaming.md) | [**Русский перевод**](books/ru/how-to-quit-gaming.md) | [**Versão em Português**](books/pt/how-to-quit-gaming.md)
 
 ---
 
@@ -18,7 +18,7 @@
 
 **“科学地戒游戏——毒玩计划”**（Stop Gaming / Quit Gaming）是由资深全栈工程师、前重度游戏沉迷受害者及成功戒断者**张健**倾力打造的开源实战体系。融合行为经济学、脑神经多巴胺回路重塑与现代大模型 AI Agent：
 
-1. 📘 **全套理论开源**：完整收录原著专著[《科学地戒游戏——毒玩计划》](books/zh/how-to-quit-gaming.md)、[英文版译本 (English E-Book)](books/en/how-to-quit-gaming.md)、[日文版译本 (日本語)](books/ja/how-to-quit-gaming.md)与[俄文版译本 (Русский)](books/ru/how-to-quit-gaming.md)；
+1. 📘 **全套理论开源**：完整收录原著专著[《科学地戒游戏——毒玩计划》](books/zh/how-to-quit-gaming.md)、[英文版译本 (English E-Book)](books/en/how-to-quit-gaming.md)、[日文版译本 (日本語)](books/ja/how-to-quit-gaming.md)、[俄文版译本 (Русский)](books/ru/how-to-quit-gaming.md)与[葡文版译本 (Português)](books/pt/how-to-quit-gaming.md)；
 2. 🤖 **AI 戒断导师 Skill**：开箱即用的腾讯 WorkBuddy / Claude / Coze / Dify 交互式教练包；
 3. 📊 **专业量化工具**：WHO 玩游戏失调 16 级对照表、利弊分析矩阵、急性冲动阻断协议与每日打卡模板。
 
@@ -45,7 +45,8 @@ stop-gaming/
 ├── README.md                   # 英文主页（面向全球与 SEO 检索）
 ├── README.zh-CN.md             # 中文主页与实操指南
 ├── README.ja.md                # 日文主页与实操指南
-├── README.ru.md                # 俄文主页与实操指南 (SEO 检索)
+├── README.ru.md                # 俄文主页与实操指南
+├── README.pt.md                # 葡文主页与实操指南 (SEO 检索)
 ├── books/                      # 电子书与专著正文
 │   ├── zh/                     # 《科学地戒游戏——毒玩计划》中文全书
 │   │   └── how-to-quit-gaming.md
@@ -55,7 +56,10 @@ stop-gaming/
 │   ├── ja/                     # 日文版翻译 (科学的にゲームをやめる方法)
 │   │   ├── README.md
 │   │   └── how-to-quit-gaming.md
-│   └── ru/                     # 俄文版翻译 (Как научно бросить играть в видеоигры)
+│   ├── ru/                     # 俄文版翻译 (Как научно бросить играть в видеоигры)
+│   │   ├── README.md
+│   │   └── how-to-quit-gaming.md
+│   └── pt/                     # 葡文版翻译 (Como Parar de Jogar Cientificamente)
 │       ├── README.md
 │       └── how-to-quit-gaming.md
 ├── skills/                     # AI Skills 集合
@@ -107,9 +111,10 @@ stop-gaming/
 - [x] 开源英文原著译本：[Scientific Gaming Detox](books/en/how-to-quit-gaming.md)
 - [x] 开源日文原著译本：[科学的にゲームをやめる方法](books/ja/how-to-quit-gaming.md)
 - [x] 开源俄文原著译本：[Как научно бросить играть в видеоигры](books/ru/how-to-quit-gaming.md)
+- [x] 开源葡文原著译本：[Como Parar de Jogar Cientificamente](books/pt/how-to-quit-gaming.md)
 - [x] 发布首版玩家自救 AI 导师 Skill (`quit-gaming` v1.0.1)
 - [ ] 推出针对沉迷儿童家长的亲子干预指导 Skill (`stop-gaming`)
-- [ ] 推出海外版英文、日文与俄文 AI Coach
+- [ ] 推出海外版英文、日文、俄文与葡文 AI Coach
 - [ ] 在 [jieyouxi.com](https://www.jieyouxi.com) 与 [quitgaming.com](https://www.quitgaming.com) 上线在线交互式 16 级依赖程度自测器
 
 ---

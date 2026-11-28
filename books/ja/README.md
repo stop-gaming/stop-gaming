@@ -13,4 +13,4 @@
 ## 著書を読む
 
 📖 **日本語版の全文を読む**：[**『科学的にゲームをやめる方法——毒玩計画』(how-to-quit-gaming.md)**](how-to-quit-gaming.md)  
-🌏 **他言語版**：[**中文原著 (Chinese)**](../zh/how-to-quit-gaming.md) | [**English Translation**](../en/how-to-quit-gaming.md) | [**Русский перевод (Russian)**](../ru/how-to-quit-gaming.md)
+🌏 **他言語版**：[**中文原著 (Chinese)**](../zh/how-to-quit-gaming.md) | [**English Translation**](../en/how-to-quit-gaming.md) | [**Русский перевод (Russian)**](../ru/how-to-quit-gaming.md) | [**Versão em Português**](../pt/how-to-quit-gaming.md)
