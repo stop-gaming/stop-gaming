@@ -4,7 +4,6 @@
 ### The Open-Source Scientific Gaming Detox Framework & AI Coaches
 #### 科学地戒游戏——“毒玩计划”与 AI 戒断导师开源生态
 
-[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 [![WorkBuddy Compatible](https://img.shields.io/badge/WorkBuddy-Compatible-success.svg)](https://open.workbuddy.cn)
 [![GitHub stars](https://img.shields.io/github/stars/stop-gaming/stop-gaming?style=social)](https://github.com/stop-gaming/stop-gaming)
 

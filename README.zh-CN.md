@@ -3,7 +3,6 @@
 # 🎮 科学地戒游戏——“毒玩计划” (Stop Gaming / Quit Gaming Plan)
 ### 开源科学戒游戏理论体系、量化评估与 AI 戒断导师生态
 
-[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 [![WorkBuddy 兼容](https://img.shields.io/badge/WorkBuddy-认证兼容-success.svg)](https://open.workbuddy.cn)
 [![GitHub stars](https://img.shields.io/github/stars/stop-gaming/stop-gaming?style=social)](https://github.com/stop-gaming/stop-gaming)
 
