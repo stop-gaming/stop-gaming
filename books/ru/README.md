@@ -13,4 +13,4 @@
 ## Читать книгу
 
 📖 **Читать полный русский перевод книги**: [**«Как научно бросить играть в видеоигры: План «Ядовитая игра»» (how-to-quit-gaming.md)**](how-to-quit-gaming.md)  
-🌏 **Другие языковые версии**: [**中文原著 (Оригинал на китайском)**](../zh/how-to-quit-gaming.md) | [**English Translation (Английский)**](../en/how-to-quit-gaming.md) | [**日本語版 (Японский)**](../ja/how-to-quit-gaming.md) | [**Versão em Português (Португальский)**](../pt/how-to-quit-gaming.md)
+🌏 **Другие языковые версии**: [**中文原著 (Оригинал на китайском)**](../zh/how-to-quit-gaming.md) | [**English Translation (Английский)**](../en/how-to-quit-gaming.md) | [**日本語版 (Японский)**](../ja/how-to-quit-gaming.md) | [**Versão em Português (Португальский)**](../pt/how-to-quit-gaming.md) | [**Versión en Español (Испанский)**](../es/how-to-quit-gaming.md)
