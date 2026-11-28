@@ -5,6 +5,7 @@
 
 # Build and distributions
 dist/
+skills/dist/
 *.zip
 
 # Node / Editor

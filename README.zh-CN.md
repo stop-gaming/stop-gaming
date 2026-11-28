@@ -72,7 +72,7 @@ stop-gaming/
    ./tools/package-skills.sh quit-gaming
    ```
 2. 打开 [WorkBuddy 开放平台](https://open.workbuddy.cn) -> **技能管理** -> **新建技能**；
-3. 上传生成的 `dist/quit-gaming.zip` 包即可完成部署与审核。
+3. 上传生成的 `skills/dist/quit-gaming.zip` 包即可完成部署与审核。
 
 ### 2. 在其他大模型平台（Claude / Cursor / Coze / Dify）
 - 直接将 `skills/quit-gaming/SKILL.md` 的内容填入 Agent 的 System Prompt；

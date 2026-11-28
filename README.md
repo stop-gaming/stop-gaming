@@ -73,7 +73,7 @@ stop-gaming/
    ./tools/package-skills.sh quit-gaming
    ```
 2. Navigate to [WorkBuddy Open Platform](https://open.workbuddy.cn) -> **Skill Management** -> **Create Skill**.
-3. Upload `dist/quit-gaming.zip`.
+3. Upload `skills/dist/quit-gaming.zip`.
 4. Submit for review or install directly to your local WorkBuddy agent.
 
 ### 2. Standalone Agent (Claude, Cursor, Ollama, Dify)

@@ -8,7 +8,7 @@ set -e
 
 ROOT_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)"
 SKILLS_DIR="$ROOT_DIR/skills"
-DIST_DIR="$ROOT_DIR/dist"
+DIST_DIR="$SKILLS_DIR/dist"
 
 mkdir -p "$DIST_DIR"
 
@@ -38,13 +38,13 @@ package_single_skill() {
 
   local latest_zip="${skill_name}.zip"
 
-  echo "📦 Packaging $skill_name (v$version) -> dist/$latest_zip ..."
+  echo "📦 Packaging $skill_name (v$version) -> skills/dist/$latest_zip ..."
 
   cd "$SKILLS_DIR"
   rm -f "$DIST_DIR/${skill_name}-v"*.zip "$DIST_DIR/$latest_zip"
-  zip -r "$DIST_DIR/$latest_zip" "$skill_name" -x "*.DS_Store" "*__MACOSX*" "*.git*"
+  zip -r "$DIST_DIR/$latest_zip" "$skill_name" -x "*.DS_Store" "*__MACOSX*" "*.git*" "*dist*"
 
-  echo "✅ Successfully packaged: dist/$latest_zip"
+  echo "✅ Successfully packaged: skills/dist/$latest_zip"
 }
 
 if [ -n "$target_skill" ]; then
@@ -57,12 +57,12 @@ if [ -n "$target_skill" ]; then
 else
   echo "🚀 Packaging skills found in $SKILLS_DIR ..."
   for s in "$SKILLS_DIR"/*; do
-    if [ -d "$s" ]; then
+    if [ -d "$s" ] && [ "$(basename "$s")" != "dist" ]; then
       package_single_skill "$s"
     fi
   done
 fi
 
 echo ""
-echo "🎉 Build complete. Available zip distributions in dist/:"
+echo "🎉 Build complete. Available zip distributions in skills/dist/:"
 ls -lh "$DIST_DIR"
