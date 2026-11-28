@@ -1,0 +1,16 @@
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Build and distributions
+dist/
+*.zip
+
+# Node / Editor
+node_modules/
+.vscode/
+.idea/
+*.swp
+*.bak
+*~

@@ -1,0 +1,119 @@
+<div align="center">
+
+# 🎮 科学地戒游戏——“毒玩计划” (Stop Gaming / Quit Gaming Plan)
+### 开源科学戒游戏理论体系、量化评估与 AI 戒断导师生态
+
+[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
+[![WorkBuddy 兼容](https://img.shields.io/badge/WorkBuddy-认证兼容-success.svg)](https://open.workbuddy.cn)
+[![官网: jieyouxi.com](https://img.shields.io/badge/官网-jieyouxi.com-orange.svg)](https://jieyouxi.com)
+[![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](CONTRIBUTING.md)
+[![GitHub stars](https://img.shields.io/github/stars/quitgaming/stop-gaming?style=social)](https://github.com/quitgaming/stop-gaming)
+
+[**English**](README.md) | [**简体中文**](README.zh-CN.md) | [**jieyouxi.com (戒游戏中文网)**](https://jieyouxi.com)
+
+---
+
+</div>
+
+## 📖 项目简介
+
+过度游戏与网瘾已经严重侵蚀了成千上万青少年与成年人的学业、事业与家庭幸福。市面上绝大多数戒游戏指南出自未曾亲历沉迷的理论专家之手，盲目提倡靠意志力硬撑或粗暴拔网线，复发率极高。
+
+**“科学地戒游戏——毒玩计划”**（Stop Gaming / Quit Gaming）是由资深全栈工程师、前重度游戏沉迷受害者及成功戒断者**张健**倾力打造的开源实战体系。融合行为经济学、脑神经多巴胺回路重塑与现代大模型 AI Agent：
+
+1. 📘 **全套理论开源**：完整收录原著专著《科学地戒游戏——毒玩计划》（原《科学的戒游戏方法》）；
+2. 🤖 **AI 戒断导师 Skill**：开箱即用的腾讯 WorkBuddy / Claude / Coze / Dify 交互式教练包；
+3. 📊 **专业量化工具**：WHO 玩游戏失调 16 级对照表、利弊分析矩阵、急性冲动阻断协议与每日打卡模板。
+
+---
+
+## ⚡ 核心理论架构：“制毒机”（智、读、计）
+
+张健老师在“毒玩计划”中提炼的核心实操动作升级为**“智、读、计”**三支柱（谐音**“制毒机”**）：
+
+> **“制毒机”造的“毒”专门用于实施“毒玩计划”，毒害那颗“想玩游戏的心”！**
+
+| 支柱 | 核心动作 | 心理与神经机制 |
+| :--- | :--- | :--- |
+| **智 (Zhi)** | 依靠“智囊团”施行“他律” | 单打独斗对抗多巴胺必败。组建 2~4 人的亲友“控游戏智囊团”，借他律力量快速建立监管安全网。 |
+| **读 (Du)** | 多读书、多赚钱、谈恋爱 | 时间具有排他性。读书破迷惘（修身）、赚钱树立价值（自律）、恋爱回归现实温情（他律），现实被充盈，游戏便无立足之地。 |
+| **计 (Ji)** | 按“计划”玩游戏（“划”通“话”） | 没有计划的玩游戏必泛滥成灾。玩与戒都要提前定计划，且在全过程中随时向智囊团成员说话汇报。 |
+
+---
+
+## 🗂️ 仓库目录结构
+
+```text
+stop-gaming/
+├── README.md                   # 英文主页（面向全球与 SEO 检索）
+├── README.zh-CN.md             # 中文主页与实操指南
+├── books/                      # 电子书与专著正文
+│   ├── zh/                     # 《科学地戒游戏——毒玩计划》中文全书
+│   │   └── how-to-quit-gaming.md
+│   └── en/                     # 英文版翻译与摘要（筹备中）
+├── skills/                     # AI Skills 集合
+│   ├── quit-gaming/            # [玩家自救版] 科学地戒游戏——毒玩计划
+│   │   ├── SKILL.md            # 系统指令 Prompt 与元数据规范
+│   │   ├── references/         # 利弊分析、替代活动、复发应对协议
+│   │   └── templates/          # 16级评测表、5分钟急救卡、每日打卡
+│   └── stop-gaming/            # [家长救助版] 戒游戏家长助手 (Roadmap)
+├── tools/                      # 构建与打包脚本
+│   └── package-skills.sh       # WorkBuddy Skill 一键打包脚本
+└── docs/                       # 延伸资料、量表与研究素材
+```
+
+---
+
+## 🚀 快速上手：部署 AI 戒断导师
+
+### 1. 在腾讯 WorkBuddy 中使用（推荐）
+1. 执行打包脚本生成最新的 Skill 发行包：
+   ```bash
+   ./tools/package-skills.sh quit-gaming
+   ```
+2. 打开 [WorkBuddy 开放平台](https://open.workbuddy.cn) -> **技能管理** -> **新建技能**；
+3. 上传生成的 `dist/quit-gaming.zip` 包即可完成部署与审核。
+
+### 2. 在其他大模型平台（Claude / Cursor / Coze / Dify）
+- 直接将 `skills/quit-gaming/SKILL.md` 的内容填入 Agent 的 System Prompt；
+- 将 `skills/quit-gaming/references/` 与 `books/zh/how-to-quit-gaming.md` 作为知识库文件挂载。
+
+---
+
+## 📈 WHO 玩游戏失调症 16 级量化定级
+
+根据每周游戏时长，本体系建立了清晰的量化诊断梯队：
+
+- **绝对健康**（0 小时/周）：终生不玩，产生免疫抗体。
+- **安全亚健康**（≤ 4 小时/周）：生理安全极限，不损害多巴胺受体，长期稳定可控。
+- **危险亚健康**（4 ~ 7 小时/周）：滑入成瘾临界区，必须立即用“智囊团他律”锁在安全线内。
+- **轻度失调**（7 ~ 14 小时/周，日均 1~2 小时）：侵占 20%~40% 正常工作学习时间。
+- **中度失调**（14 ~ 21 小时/周，日均 2~3 小时）：相当于半职业玩家，注意力严重被撕裂。
+- **重度失调**（21 ~ 35 小时/周，日均 3~5 小时）：工作/学业严重滑坡，身心健康亮红灯。
+- **住院级失调**（35 ~ 49 小时/周，日均 5~7 小时）：除睡眠外大部分时间被虚拟吞噬。
+- **ICU 级 / 无语级失调**（> 49 小时/周，日均 7~16 小时以上）：极度透支机体与精神，并发症高危期。
+
+---
+
+## 🗺️ 发展规划 (Roadmap)
+
+- [x] 开源中文原著专著：《科学地戒游戏——毒玩计划》
+- [x] 发布首版玩家自救 AI 导师 Skill (`quit-gaming` v1.0.1)
+- [ ] 推出针对沉迷儿童家长的亲子干预指导 Skill (`stop-gaming`)
+- [ ] 翻译英文理论摘要与海外版 AI Coach (`books/en/`)
+- [ ] 在 [jieyouxi.com](https://jieyouxi.com) 与 [quitgaming.com](https://quitgaming.com) 上线在线交互式 16 级依赖程度自测器
+
+---
+
+## ⭐ 支持我们
+
+如果本项目的理论或 AI 工具对你或身边的人有所启发与帮助，欢迎点亮右上角的 **Star** 支持我们！
+
+[![Star History Chart](https://api.star-history.com/svg?repos=quitgaming/stop-gaming&type=Date)](https://star-history.com/#quitgaming/stop-gaming&Date)
+
+---
+
+## 📄 开源许可证
+
+本项目基于 [MIT 许可证](LICENSE) 开源。  
+Copyright © 2026 张健 (Zhang Jian) / quitgaming.com / jieyouxi.com.

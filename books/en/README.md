@@ -1,0 +1,13 @@
+# Scientific Gaming Detox — Toxic Gaming Plan (English)
+
+This directory hosts the English theoretical framework, translations, and executive summaries of Zhang Jian's *Scientific Gaming Detox: The Toxic Gaming Plan*.
+
+## Key Concepts
+
+- **The "Toxic Gaming Plan" (毒玩计划)**: An evidence-based methodology designed to detoxify and neutralize the obsessive urge to game by filling one's life with higher-order dopamine from reality.
+- **The Core Triad ("Zhi-Du-Ji" / Zhidu Ji)**:
+  - **Zhi (Mastermind Accountability)**: Enforcing gentle, external accountability through a trusted circle.
+  - **Du (Reading, Earning, Loving)**: Cultivating intrinsic discipline, intellectual depth, economic sovereignty, and authentic human connection.
+  - **Ji (Planned Gaming)**: Strict, transparent scheduling with frequent status reporting to the mastermind.
+
+*(Full English translation and executive summary are currently in preparation.)*
