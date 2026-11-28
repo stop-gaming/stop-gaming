@@ -7,7 +7,7 @@
 [![WorkBuddy Compatible](https://img.shields.io/badge/WorkBuddy-Compatible-success.svg)](https://open.workbuddy.cn)
 [![GitHub stars](https://img.shields.io/github/stars/stop-gaming/stop-gaming?style=social)](https://github.com/stop-gaming/stop-gaming)
 
-[**English**](README.md) | [**简体中文**](README.zh-CN.md) | [**日本語**](README.ja.md) | [**Read E-Book (En)**](books/en/how-to-quit-gaming.md) | [**書籍を読む (日)**](books/ja/how-to-quit-gaming.md) | [**中文原著**](books/zh/how-to-quit-gaming.md) | [**戒游戏网**](https://www.jieyouxi.com)
+[**English**](README.md) | [**简体中文**](README.zh-CN.md) | [**日本語**](README.ja.md) | [**Read E-Book (En)**](books/en/how-to-quit-gaming.md) | [**書籍を読む (日)**](books/ja/how-to-quit-gaming.md) | [**中文原著**](books/zh/how-to-quit-gaming.md)
 
 ---
 

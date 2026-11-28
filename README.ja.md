@@ -8,7 +8,7 @@
 [![GitHub stars](https://img.shields.io/github/stars/stop-gaming/stop-gaming?style=social)](https://github.com/stop-gaming/stop-gaming)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 
-[**English**](README.md) | [**简体中文**](README.zh-CN.md) | [**日本語**](README.ja.md) | [**著書を読む (日本語)**](books/ja/how-to-quit-gaming.md) | [**English E-Book**](books/en/how-to-quit-gaming.md) | [**戒游戏网**](https://www.jieyouxi.com)
+[**English**](README.md) | [**简体中文**](README.zh-CN.md) | [**日本語**](README.ja.md) | [**著書を読む (日本語)**](books/ja/how-to-quit-gaming.md) | [**English E-Book**](books/en/how-to-quit-gaming.md)
 
 ---
 
