@@ -8,7 +8,7 @@
 [![WorkBuddy Compatible](https://img.shields.io/badge/WorkBuddy-Compatible-success.svg)](https://open.workbuddy.cn)
 [![Website: jieyouxi.com](https://img.shields.io/badge/Website-jieyouxi.com-orange.svg)](https://jieyouxi.com)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](CONTRIBUTING.md)
-[![GitHub stars](https://img.shields.io/github/stars/quitgaming/stop-gaming?style=social)](https://github.com/quitgaming/stop-gaming)
+[![GitHub stars](https://img.shields.io/github/stars/stop-gaming/stop-gaming?style=social)](https://github.com/stop-gaming/stop-gaming)
 
 [**English**](README.md) | [**简体中文 (Chinese Docs)**](README.zh-CN.md) | [**阅读电子书 (E-Book)**](books/zh/how-to-quit-gaming.md) | [**戒游戏中文网**](https://www.jieyouxi.com)
 
@@ -111,7 +111,7 @@ Our framework quantifies gaming dependency based on weekly gaming hours:
 
 If this project helps you or someone you care about reclaim their focus and life, please consider giving us a **Star** on GitHub!
 
-[![Star History Chart](https://api.star-history.com/svg?repos=quitgaming/stop-gaming&type=Date)](https://star-history.com/#quitgaming/stop-gaming&Date)
+[![Star History Chart](https://api.star-history.com/svg?repos=stop-gaming/stop-gaming&type=Date)](https://star-history.com/#stop-gaming/stop-gaming&Date)
 
 ---
 

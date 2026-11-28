@@ -7,7 +7,7 @@
 [![WorkBuddy 兼容](https://img.shields.io/badge/WorkBuddy-认证兼容-success.svg)](https://open.workbuddy.cn)
 [![官网: jieyouxi.com](https://img.shields.io/badge/官网-jieyouxi.com-orange.svg)](https://jieyouxi.com)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](CONTRIBUTING.md)
-[![GitHub stars](https://img.shields.io/github/stars/quitgaming/stop-gaming?style=social)](https://github.com/quitgaming/stop-gaming)
+[![GitHub stars](https://img.shields.io/github/stars/stop-gaming/stop-gaming?style=social)](https://github.com/stop-gaming/stop-gaming)
 
 [**English**](README.md) | [**简体中文**](README.zh-CN.md) | [**阅读电子书**](books/zh/how-to-quit-gaming.md) | [**戒游戏中文网**](https://www.jieyouxi.com)
 
@@ -109,7 +109,7 @@ stop-gaming/
 
 如果本项目的理论或 AI 工具对你或身边的人有所启发与帮助，欢迎点亮右上角的 **Star** 支持我们！
 
-[![Star History Chart](https://api.star-history.com/svg?repos=quitgaming/stop-gaming&type=Date)](https://star-history.com/#quitgaming/stop-gaming&Date)
+[![Star History Chart](https://api.star-history.com/svg?repos=stop-gaming/stop-gaming&type=Date)](https://star-history.com/#stop-gaming/stop-gaming&Date)
 
 ---
 
