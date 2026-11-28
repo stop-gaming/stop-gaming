@@ -9,7 +9,7 @@
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](CONTRIBUTING.md)
 [![GitHub stars](https://img.shields.io/github/stars/quitgaming/stop-gaming?style=social)](https://github.com/quitgaming/stop-gaming)
 
-[**English**](README.md) | [**简体中文**](README.zh-CN.md) | [**jieyouxi.com (戒游戏中文网)**](https://www.jieyouxi.com)
+[**English**](README.md) | [**简体中文**](README.zh-CN.md) | [**阅读电子书**](books/zh/how-to-quit-gaming.md) | [**戒游戏中文网**](https://www.jieyouxi.com)
 
 ---
 
@@ -21,7 +21,7 @@
 
 **“科学地戒游戏——毒玩计划”**（Stop Gaming / Quit Gaming）是由资深全栈工程师、前重度游戏沉迷受害者及成功戒断者**张健**倾力打造的开源实战体系。融合行为经济学、脑神经多巴胺回路重塑与现代大模型 AI Agent：
 
-1. 📘 **全套理论开源**：完整收录原著专著《科学地戒游戏——毒玩计划》；
+1. 📘 **全套理论开源**：完整收录原著专著[《科学地戒游戏——毒玩计划》](books/zh/how-to-quit-gaming.md)；
 2. 🤖 **AI 戒断导师 Skill**：开箱即用的腾讯 WorkBuddy / Claude / Coze / Dify 交互式教练包；
 3. 📊 **专业量化工具**：WHO 玩游戏失调 16 级对照表、利弊分析矩阵、急性冲动阻断协议与每日打卡模板。
 
