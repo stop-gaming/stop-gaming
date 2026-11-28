@@ -25,6 +25,12 @@ package_single_skill() {
 
   echo "🔍 Checking skill: $skill_name ..."
 
+  # Automatically sync theoretical e-book assets from books/ into skill directory
+  if [ "$skill_name" = "quit-gaming" ] && [ -f "$ROOT_DIR/books/zh/how-to-quit-gaming.md" ]; then
+    echo "📄 Syncing single source of truth: books/zh/how-to-quit-gaming.md -> $skill_path/how-to-quit-gaming.md"
+    cp -f "$ROOT_DIR/books/zh/how-to-quit-gaming.md" "$skill_path/how-to-quit-gaming.md"
+  fi
+
   for field in "name:" "display_name:" "display_name_en:" "description:" "description_zh:" "description_en:" "version:" "author:"; do
     if ! grep -q "^$field" "$skill_path/SKILL.md"; then
       echo "⚠️ Warning: '$field' might be missing in $skill_name/SKILL.md frontmatter"
