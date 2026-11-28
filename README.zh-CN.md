@@ -9,7 +9,7 @@
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](CONTRIBUTING.md)
 [![GitHub stars](https://img.shields.io/github/stars/quitgaming/stop-gaming?style=social)](https://github.com/quitgaming/stop-gaming)
 
-[**English**](README.md) | [**简体中文**](README.zh-CN.md) | [**jieyouxi.com (戒游戏中文网)**](https://jieyouxi.com)
+[**English**](README.md) | [**简体中文**](README.zh-CN.md) | [**jieyouxi.com (戒游戏中文网)**](https://www.jieyouxi.com)
 
 ---
 
@@ -101,7 +101,7 @@ stop-gaming/
 - [x] 发布首版玩家自救 AI 导师 Skill (`quit-gaming` v1.0.1)
 - [ ] 推出针对沉迷儿童家长的亲子干预指导 Skill (`stop-gaming`)
 - [ ] 翻译英文理论摘要与海外版 AI Coach (`books/en/`)
-- [ ] 在 [jieyouxi.com](https://jieyouxi.com) 与 [quitgaming.com](https://quitgaming.com) 上线在线交互式 16 级依赖程度自测器
+- [ ] 在 [jieyouxi.com](https://www.jieyouxi.com) 与 [quitgaming.com](https://www.quitgaming.com) 上线在线交互式 16 级依赖程度自测器
 
 ---
 

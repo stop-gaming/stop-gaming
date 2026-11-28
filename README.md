@@ -10,7 +10,7 @@
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](CONTRIBUTING.md)
 [![GitHub stars](https://img.shields.io/github/stars/quitgaming/stop-gaming?style=social)](https://github.com/quitgaming/stop-gaming)
 
-[**English**](README.md) | [**简体中文 (Chinese Docs)**](README.zh-CN.md) | [**jieyouxi.com (戒游戏中文网)**](https://jieyouxi.com)
+[**English**](README.md) | [**简体中文 (Chinese Docs)**](README.zh-CN.md) | [**jieyouxi.com (戒游戏中文网)**](https://www.jieyouxi.com)
 
 ---
 
@@ -103,7 +103,7 @@ Our framework quantifies gaming dependency based on weekly gaming hours:
 - [x] Release Player Detox Coach Skill (`quit-gaming` v1.0.1) for WorkBuddy
 - [ ] English translation of full theoretical chapters (`books/en/`)
 - [ ] Parents Intervention Coach Skill (`stop-gaming`)
-- [ ] Web-based interactive self-assessment calculator on [jieyouxi.com](https://jieyouxi.com) / [quitgaming.com](https://quitgaming.com)
+- [ ] Web-based interactive self-assessment calculator on [jieyouxi.com](https://www.jieyouxi.com) / [quitgaming.com](https://www.quitgaming.com)
 
 ---
 
