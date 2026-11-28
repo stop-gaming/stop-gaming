@@ -5,11 +5,10 @@
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 [![WorkBuddy 兼容](https://img.shields.io/badge/WorkBuddy-认证兼容-success.svg)](https://open.workbuddy.cn)
-[![官网: jieyouxi.com](https://img.shields.io/badge/官网-jieyouxi.com-orange.svg)](https://jieyouxi.com)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](CONTRIBUTING.md)
 [![GitHub stars](https://img.shields.io/github/stars/stop-gaming/stop-gaming?style=social)](https://github.com/stop-gaming/stop-gaming)
 
-[**English**](README.md) | [**简体中文**](README.zh-CN.md) | [**阅读电子书**](books/zh/how-to-quit-gaming.md) | [**戒游戏中文网**](https://www.jieyouxi.com)
+[**English**](README.md) | [**简体中文**](README.zh-CN.md) | [**阅读电子书**](books/zh/how-to-quit-gaming.md) | [**戒游戏网**](https://www.jieyouxi.com)
 
 ---
 
