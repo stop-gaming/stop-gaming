@@ -13,4 +13,4 @@ Este diretório contém a tradução integral para o português e a fundamentaç
 ## Ler o Livro
 
 📖 **Ler a tradução completa em português**: [**«Como Parar de Jogar Cientificamente: O Plano Jogo Tóxico» (how-to-quit-gaming.md)**](how-to-quit-gaming.md)  
-🌏 **Outros Idiomas**: [**中文原著 (Original em Chinês)**](../zh/how-to-quit-gaming.md) | [**English Translation (Inglês)**](../en/how-to-quit-gaming.md) | [**日本語版 (Japonês)**](../ja/how-to-quit-gaming.md) | [**Русский перевод (Russo)**](../ru/how-to-quit-gaming.md) | [**Versión en Español (Espanhol)**](../es/how-to-quit-gaming.md)
+🌏 **Outros Idiomas**: [**中文原著 (Original em Chinês)**](../zh/how-to-quit-gaming.md) | [**English Translation (Inglês)**](../en/how-to-quit-gaming.md) | [**日本語版 (Japonês)**](../ja/how-to-quit-gaming.md) | [**Русский перевод (Russo)**](../ru/how-to-quit-gaming.md) | [**Versión en Español (Espanhol)**](../es/how-to-quit-gaming.md) | [**한국어 번역본 (Coreano)**](../ko/how-to-quit-gaming.md)

@@ -13,4 +13,4 @@ Este directorio contiene la traducción íntegra al español y la fundamentació
 ## Leer el Libro
 
 📖 **Leer la traducción completa al español**: [**«Cómo dejar los videojuegos científicamente: El Plan «Juego Tóxico»» (how-to-quit-gaming.md)**](how-to-quit-gaming.md)  
-🌏 **Otros Idiomas**: [**中文原著 (Original en Chino)**](../zh/how-to-quit-gaming.md) | [**English Translation (Inglés)**](../en/how-to-quit-gaming.md) | [**日本語版 (Japonés)**](../ja/how-to-quit-gaming.md) | [**Русский перевод (Ruso)**](../ru/how-to-quit-gaming.md) | [**Versão em Português (Portugués)**](../pt/how-to-quit-gaming.md)
+🌏 **Otros Idiomas**: [**中文原著 (Original en Chino)**](../zh/how-to-quit-gaming.md) | [**English Translation (Inglés)**](../en/how-to-quit-gaming.md) | [**日本語版 (Japonés)**](../ja/how-to-quit-gaming.md) | [**Русский перевод (Ruso)**](../ru/how-to-quit-gaming.md) | [**Versão em Português (Portugués)**](../pt/how-to-quit-gaming.md) | [**한국어 번역본 (Coreano)**](../ko/how-to-quit-gaming.md)

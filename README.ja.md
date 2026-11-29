@@ -8,7 +8,7 @@
 [![GitHub stars](https://img.shields.io/github/stars/stop-gaming/stop-gaming?style=social)](https://github.com/stop-gaming/stop-gaming)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 
-[**English**](README.md) | [**简体中文**](README.zh-CN.md) | [**日本語**](README.ja.md) | [**Русский**](README.ru.md) | [**Português**](README.pt.md) | [**Español**](README.es.md) | [**著書を読む (日本語)**](books/ja/how-to-quit-gaming.md) | [**中文原著**](books/zh/how-to-quit-gaming.md) | [**English E-Book**](books/en/how-to-quit-gaming.md) | [**ロシア語版**](books/ru/how-to-quit-gaming.md) | [**ポルトガル語版**](books/pt/how-to-quit-gaming.md) | [**スペイン語版**](books/es/how-to-quit-gaming.md)
+[**English**](README.md) | [**简体中文**](README.zh-CN.md) | [**日本語**](README.ja.md) | [**Русский**](README.ru.md) | [**Português**](README.pt.md) | [**Español**](README.es.md) | [**한국어**](README.ko.md) | [**著書を読む (日本語)**](books/ja/how-to-quit-gaming.md) | [**中文原著**](books/zh/how-to-quit-gaming.md) | [**English E-Book**](books/en/how-to-quit-gaming.md) | [**ロシア語版**](books/ru/how-to-quit-gaming.md) | [**ポルトガル語版**](books/pt/how-to-quit-gaming.md) | [**スペイン語版**](books/es/how-to-quit-gaming.md) | [**韓国語版**](books/ko/how-to-quit-gaming.md)
 
 ---
 
@@ -22,7 +22,7 @@
 
 当リポジトリでは、以下のリソースをすべてオープンソースとして提供しています：
 
-1. 📘 **体系的理論の全公開**：原著専著[『科学的にゲームをやめる方法——毒玩計画』(日本語翻訳全文)](books/ja/how-to-quit-gaming.md) および [中国語原著 (中文)](books/zh/how-to-quit-gaming.md) / [英語訳 (English)](books/en/how-to-quit-gaming.md) / [ロシア語訳 (Русский)](books/ru/how-to-quit-gaming.md) / [ポルトガル語訳 (Português)](books/pt/how-to-quit-gaming.md) / [スペイン語訳 (Español)](books/es/how-to-quit-gaming.md)
+1. 📘 **体系的理論の全公開**：原著専著[『科学的にゲームをやめる方法——毒玩計画』(日本語翻訳全文)](books/ja/how-to-quit-gaming.md) および [中国語原著 (中文)](books/zh/how-to-quit-gaming.md) / [英語訳 (English)](books/en/how-to-quit-gaming.md) / [ロシア語訳 (Русский)](books/ru/how-to-quit-gaming.md) / [ポルトガル語訳 (Português)](books/pt/how-to-quit-gaming.md) / [スペイン語訳 (Español)](books/es/how-to-quit-gaming.md) / [韓国語訳 (한국어)](books/ko/how-to-quit-gaming.md)
 2. 🤖 **AI脱ゲームコーチ・スキル**：Tencent WorkBuddy、Claude、Cursor、Dify、Coze に即時デプロイ可能なプレイヤー自救用プロンプト・スキル（`quit-gaming`）
 3. 📊 **科学的診断ツール**：WHO基準に基づく「16段階ゲーム依存症重症度スケール」、ドーパミン受容体回復プロトコル、利害得失分析表（Cost-Benefit Analysis Matrix）
 
@@ -52,6 +52,7 @@ stop-gaming/
 ├── README.ru.md                # ロシア語公式ドキュメント (Russian Docs)
 ├── README.pt.md                # ポルトガル語公式ドキュメント (Portuguese Docs)
 ├── README.es.md                # スペイン語公式ドキュメント (Spanish Docs)
+├── README.ko.md                # 韓国語公式ドキュメント (Korean Docs)
 ├── books/                      # 理論原著・各言語翻訳
 │   ├── zh/                     # 《科学地戒游戏——毒玩计划》中国語原著
 │   │   └── how-to-quit-gaming.md
@@ -67,7 +68,10 @@ stop-gaming/
 │   ├── pt/                     # ポルトガル語翻訳版 (Como Parar de Jogar Cientificamente)
 │   │   ├── README.md
 │   │   └── how-to-quit-gaming.md
-│   └── es/                     # スペイン語翻訳版 (Cómo dejar los videojuegos científicamente)
+│   ├── es/                     # スペイン語翻訳版 (Cómo dejar los videojuegos científicamente)
+│   │   ├── README.md
+│   │   └── how-to-quit-gaming.md
+│   └── ko/                     # 韓国語翻訳版 (과학적으로 게임 끊기: 독놀 플랜)
 │       ├── README.md
 │       └── how-to-quit-gaming.md
 ├── skills/                     # AI脱ゲームコーチ・スキル定義
@@ -125,9 +129,10 @@ stop-gaming/
 - [x] ロシア語翻訳版の全文公開（[Как научно бросить играть в видеоигры](books/ru/how-to-quit-gaming.md)）
 - [x] ポルトガル語翻訳版の全文公開（[Como Parar de Jogar Cientificamente](books/pt/how-to-quit-gaming.md)）
 - [x] スペイン語翻訳版の全文公開（[Cómo dejar los videojuegos científicamente](books/es/how-to-quit-gaming.md)）
+- [x] 韓国語翻訳版の全文公開（[과학적으로 게임 끊기: 독놀 플랜](books/ko/how-to-quit-gaming.md)）
 - [x] プレイヤー自救用 AI コーチ・スキル（`quit-gaming` v1.0.1）のリリース
 - [ ] 保護者向けゲーム依存介入スキル（`stop-gaming`）のリリース
-- [ ] 海外向け英語版・日本語版・ロシア語版・ポルトガル語版・スペイン語版 AI Coach の最適化
+- [ ] 海外向け英語版・日本語版・ロシア語版・ポルトガル語版・スペイン語版・韓国語版 AI Coach の最適化
 - [ ] [jieyouxi.com](https://www.jieyouxi.com) および [quitgaming.com](https://www.quitgaming.com) 上でのインタラクティブ16段階依存度診断ツールの公開
 
 ---

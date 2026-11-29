@@ -7,7 +7,7 @@
 [![GitHub stars](https://img.shields.io/github/stars/stop-gaming/stop-gaming?style=social)](https://github.com/stop-gaming/stop-gaming)
 [![Licencia: MIT](https://img.shields.io/badge/Licencia-MIT-yellow.svg)](LICENSE)
 
-[**English**](README.md) | [**简体中文**](README.zh-CN.md) | [**日本語**](README.ja.md) | [**Русский**](README.ru.md) | [**Português**](README.pt.md) | [**Español**](README.es.md) | [**Leer el libro (Español)**](books/es/how-to-quit-gaming.md) | [**中文原著**](books/zh/how-to-quit-gaming.md) | [**English E-Book**](books/en/how-to-quit-gaming.md) | [**日本語版**](books/ja/how-to-quit-gaming.md) | [**Русский перевод**](books/ru/how-to-quit-gaming.md) | [**Versão em Português**](books/pt/how-to-quit-gaming.md)
+[**English**](README.md) | [**简体中文**](README.zh-CN.md) | [**日本語**](README.ja.md) | [**Русский**](README.ru.md) | [**Português**](README.pt.md) | [**Español**](README.es.md) | [**한국어**](README.ko.md) | [**Leer el libro (Español)**](books/es/how-to-quit-gaming.md) | [**中文原著**](books/zh/how-to-quit-gaming.md) | [**English E-Book**](books/en/how-to-quit-gaming.md) | [**日本語版**](books/ja/how-to-quit-gaming.md) | [**Русский перевод**](books/ru/how-to-quit-gaming.md) | [**Versão em Português**](books/pt/how-to-quit-gaming.md) | [**Traducción al coreano**](books/ko/how-to-quit-gaming.md)
 
 ---
 
@@ -19,7 +19,7 @@ El uso excesivo de videojuegos y la adicción a internet han socavado el rendimi
 
 **«Cómo dejar los videojuegos científicamente: El Plan «Juego Tóxico»» (Stop Gaming / Toxic Gaming Plan / 毒玩计划)** es un sistema práctico de código abierto creado por el ingeniero sénior **Zhang Jian (张健)**, quien superó nueve años de adicción extrema a los videojuegos. Este método combina economía del comportamiento, neurobiología de regeneración de receptores de dopamina y agentes conversacionales de inteligencia artificial (LLM AI Agents):
 
-1. 📘 **Marco teórico integral en código abierto**: Acceso completo a la obra original [«Cómo dejar los videojuegos científicamente: El Plan «Juego Tóxico»» (traducción al español)](books/es/how-to-quit-gaming.md), junto con las versiones [original en chino (中文原著)](books/zh/how-to-quit-gaming.md), [traducción al inglés (English E-Book)](books/en/how-to-quit-gaming.md), [traducción al japonés (日本語)](books/ja/how-to-quit-gaming.md), [traducción al ruso (Русский)](books/ru/how-to-quit-gaming.md) y [traducción al portugués (Português)](books/pt/how-to-quit-gaming.md);
+1. 📘 **Marco teórico integral en código abierto**: Acceso completo a la obra original [«Cómo dejar los videojuegos científicamente: El Plan «Juego Tóxico»» (traducción al español)](books/es/how-to-quit-gaming.md), junto con las versiones [original en chino (中文原著)](books/zh/how-to-quit-gaming.md), [traducción al inglés (English E-Book)](books/en/how-to-quit-gaming.md), [traducción al japonés (日本語)](books/ja/how-to-quit-gaming.md), [traducción al ruso (Русский)](books/ru/how-to-quit-gaming.md), [traducción al portugués (Português)](books/pt/how-to-quit-gaming.md) y [traducción al coreano (한국어)](books/ko/how-to-quit-gaming.md);
 2. 🤖 **Skill de mentor IA para la deshabituación**: Paquetes interactivos listos para desplegar en Tencent WorkBuddy, Claude, Cursor, Coze y Dify (`quit-gaming`);
 3. 📊 **Herramientas de evaluación cuantitativa**: Escala de 16 niveles del Trastorno por Videojuegos de la OMS, matriz de costo-beneficio (-69 vs +23 puntos), protocolos de interrupción de impulsos agudos y plantillas de registro diario.
 
@@ -49,6 +49,7 @@ stop-gaming/
 ├── README.ru.md                # Documentación oficial en ruso
 ├── README.pt.md                # Documentación oficial en portugués
 ├── README.es.md                # Documentación oficial en español (SEO y guía práctica)
+├── README.ko.md                # Documentación oficial en coreano (SEO y guía práctica)
 ├── books/                      # Obras y fundamentación teórica
 │   ├── zh/                     # Original en chino 《科学地戒游戏——毒玩计划》
 │   │   └── how-to-quit-gaming.md
@@ -64,7 +65,10 @@ stop-gaming/
 │   ├── pt/                     # Traducción al portugués (Como Parar de Jogar Cientificamente)
 │   │   ├── README.md
 │   │   └── how-to-quit-gaming.md
-│   └── es/                     # Traducción al español (Cómo dejar los videojuegos científicamente)
+│   ├── es/                     # Traducción al español (Cómo dejar los videojuegos científicamente)
+│   │   ├── README.md
+│   │   └── how-to-quit-gaming.md
+│   └── ko/                     # Traducción al coreano (과학적으로 게임 끊기: 독놀 플랜)
 │       ├── README.md
 │       └── how-to-quit-gaming.md
 ├── skills/                     # Conjunto de Skills y Agentes de IA
@@ -118,9 +122,10 @@ Basado en las horas de juego semanales, el marco establece una graduación diagn
 - [x] Publicación de la traducción al ruso: [Как научно бросить играть в видеоигры](books/ru/how-to-quit-gaming.md)
 - [x] Publicación de la traducción al portugués: [Como Parar de Jogar Cientificamente](books/pt/how-to-quit-gaming.md)
 - [x] Publicación de la traducción al español: [Cómo dejar los videojuegos científicamente](books/es/how-to-quit-gaming.md)
+- [x] Publicación de la traducción al coreano: [과학적으로 게임 끊기: 독놀 플랜](books/ko/how-to-quit-gaming.md)
 - [x] Lanzamiento de la primera versión del Skill de autoayuda para jugadores (`quit-gaming` v1.0.1)
 - [ ] Lanzamiento del Skill de intervención parental y familiar (`stop-gaming`)
-- [ ] Optimización de versiones internacionales del AI Coach en inglés, japonés, ruso, portugués y español
+- [ ] Optimización de versiones internacionales del AI Coach en inglés, japonés, ruso, portugués, español y coreano
 - [ ] Lanzamiento del test interactivo en línea de 16 niveles de adicción en [jieyouxi.com](https://www.jieyouxi.com) y [quitgaming.com](https://www.quitgaming.com)
 
 ---

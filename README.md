@@ -7,7 +7,7 @@
 [![WorkBuddy Compatible](https://img.shields.io/badge/WorkBuddy-Compatible-success.svg)](https://open.workbuddy.cn)
 [![GitHub stars](https://img.shields.io/github/stars/stop-gaming/stop-gaming?style=social)](https://github.com/stop-gaming/stop-gaming)
 
-[**English**](README.md) | [**简体中文**](README.zh-CN.md) | [**日本語**](README.ja.md) | [**Русский**](README.ru.md) | [**Português**](README.pt.md) | [**Español**](README.es.md) | [**Read E-Book (En)**](books/en/how-to-quit-gaming.md) | [**中文原著**](books/zh/how-to-quit-gaming.md) | [**書籍を読む (日)**](books/ja/how-to-quit-gaming.md) | [**Книга (Ру)**](books/ru/how-to-quit-gaming.md) | [**Livro (Pt)**](books/pt/how-to-quit-gaming.md) | [**Libro (Es)**](books/es/how-to-quit-gaming.md)
+[**English**](README.md) | [**简体中文**](README.zh-CN.md) | [**日本語**](README.ja.md) | [**Русский**](README.ru.md) | [**Português**](README.pt.md) | [**Español**](README.es.md) | [**한국어**](README.ko.md) | [**Read E-Book (En)**](books/en/how-to-quit-gaming.md) | [**中文原著**](books/zh/how-to-quit-gaming.md) | [**書籍を読む (日)**](books/ja/how-to-quit-gaming.md) | [**Книга (Ру)**](books/ru/how-to-quit-gaming.md) | [**Livro (Pt)**](books/pt/how-to-quit-gaming.md) | [**Libro (Es)**](books/es/how-to-quit-gaming.md) | [**책 읽기 (한)**](books/ko/how-to-quit-gaming.md)
 
 ---
 
@@ -19,7 +19,7 @@ Video game dependency and behavioral gaming disorder have affected millions of t
 
 **Stop Gaming (Toxic Gaming Plan / 毒玩计划)** is an open-source, evidence-based behavioral detox framework created by veteran full-stack developer and former hardcore gamer **Zhang Jian (张健)**. Combining empirical neuroscience, behavioral economics, and AI conversational agents, this repository provides:
 
-1. 📘 **Full Theoretical Framework**: The original treatise *Scientific Gaming Detox: The Toxic Gaming Plan* ([English E-Book](books/en/how-to-quit-gaming.md) | [中文原著](books/zh/how-to-quit-gaming.md) | [日本語版](books/ja/how-to-quit-gaming.md) | [Русский перевод](books/ru/how-to-quit-gaming.md) | [Versão em Português](books/pt/how-to-quit-gaming.md) | [Versión en Español](books/es/how-to-quit-gaming.md)).
+1. 📘 **Full Theoretical Framework**: The original treatise *Scientific Gaming Detox: The Toxic Gaming Plan* ([English E-Book](books/en/how-to-quit-gaming.md) | [中文原著](books/zh/how-to-quit-gaming.md) | [日本語版](books/ja/how-to-quit-gaming.md) | [Русский перевод](books/ru/how-to-quit-gaming.md) | [Versão em Português](books/pt/how-to-quit-gaming.md) | [Versión en Español](books/es/how-to-quit-gaming.md) | [한국어 번역본](books/ko/how-to-quit-gaming.md)).
 2. 🤖 **AI Coaching Skills**: Ready-to-deploy WorkBuddy / Claude / Coze / Dify skills for players and parents.
 3. 📊 **Diagnostic Tools**: 16-level WHO Gaming Disorder assessment, dopamine replacement matrix, and relapse emergency protocols.
 
@@ -49,6 +49,7 @@ stop-gaming/
 ├── README.ru.md                # Документация на русском языке
 ├── README.pt.md                # Documentação em português
 ├── README.es.md                # Documentación en español (SEO & Guide)
+├── README.ko.md                # 한국어 가이드 및 매뉴얼 (SEO & Practical Guide)
 ├── books/                      # Full text & frameworks
 │   ├── zh/                     # 《科学地戒游戏——毒玩计划》中文全书
 │   │   └── how-to-quit-gaming.md
@@ -64,7 +65,10 @@ stop-gaming/
 │   ├── pt/                     # Tradução em português (Como Parar de Jogar Cientificamente)
 │   │   ├── README.md
 │   │   └── how-to-quit-gaming.md
-│   └── es/                     # Traducción en español (Cómo dejar los videojuegos científicamente)
+│   ├── es/                     # Traducción en español (Cómo dejar los videojuegos científicamente)
+│   │   ├── README.md
+│   │   └── how-to-quit-gaming.md
+│   └── ko/                     # 한국어 완역본 (과학적으로 게임 끊기: 독놀 플랜)
 │       ├── README.md
 │       └── how-to-quit-gaming.md
 ├── skills/                     # WorkBuddy & AI Agent Skills
@@ -120,8 +124,9 @@ Our framework quantifies gaming dependency based on weekly gaming hours:
 - [x] Russian translation of full theoretical treatise ([books/ru/how-to-quit-gaming.md](books/ru/how-to-quit-gaming.md))
 - [x] Portuguese translation of full theoretical treatise ([books/pt/how-to-quit-gaming.md](books/pt/how-to-quit-gaming.md))
 - [x] Spanish translation of full theoretical treatise ([books/es/how-to-quit-gaming.md](books/es/how-to-quit-gaming.md))
+- [x] Korean translation of full theoretical treatise ([books/ko/how-to-quit-gaming.md](books/ko/how-to-quit-gaming.md))
 - [ ] Parents Intervention Coach Skill (`stop-gaming`)
-- [ ] Multilingual AI Coaches (English, Japanese, Russian, Portuguese, Spanish)
+- [ ] Multilingual AI Coaches (English, Japanese, Russian, Portuguese, Spanish, Korean)
 - [ ] Web-based interactive self-assessment calculator on [jieyouxi.com](https://www.jieyouxi.com) / [quitgaming.com](https://www.quitgaming.com)
 
 ---
