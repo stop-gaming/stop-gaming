@@ -123,7 +123,7 @@ Basado en las horas de juego semanales, el marco establece una graduación diagn
 - [x] Publicación de la traducción al portugués: [Como Parar de Jogar Cientificamente](books/pt/how-to-quit-gaming.md)
 - [x] Publicación de la traducción al español: [Cómo dejar los videojuegos científicamente](books/es/how-to-quit-gaming.md)
 - [x] Publicación de la traducción al coreano: [과학적으로 게임 끊기: 독놀 플랜](books/ko/how-to-quit-gaming.md)
-- [x] Lanzamiento de la primera versión del Skill de autoayuda para jugadores (`quit-gaming` v1.0.1)
+- [x] Lanzamiento de la primera versión del Skill de autoayuda para jugadores (`quit-gaming` v1.0.2)
 - [ ] Lanzamiento del Skill de intervención parental y familiar (`stop-gaming`)
 - [ ] Optimización de versiones internacionales del AI Coach en inglés, japonés, ruso, portugués, español y coreano
 - [ ] Lanzamiento del test interactivo en línea de 16 niveles de adicción en [jieyouxi.com](https://www.jieyouxi.com) y [quitgaming.com](https://www.quitgaming.com)

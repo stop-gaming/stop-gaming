@@ -123,7 +123,7 @@ Com base na quantidade de horas de jogo por semana, desenvolvemos uma régua dia
 - [x] Publicação da tradução em português: [Como Parar de Jogar Cientificamente](books/pt/how-to-quit-gaming.md)
 - [x] Publicação da tradução em espanhol: [Cómo dejar los videojuegos científicamente](books/es/how-to-quit-gaming.md)
 - [x] Publicação da tradução em coreano: [과학적으로 게임 끊기: 독놀 플랜](books/ko/how-to-quit-gaming.md)
-- [x] Lançamento da primeira versão do mentor de IA para jogadores (`quit-gaming` v1.0.1)
+- [x] Lançamento da primeira versão do mentor de IA para jogadores (`quit-gaming` v1.0.2)
 - [ ] Lançamento da habilidade voltada para pais e famílias (`stop-gaming`)
 - [ ] Versões internacionais do mentor de IA (inglês, japonês, russo, português, espanhol e coreano)
 - [ ] Calculadora interativa online de autodiagnóstico nos 16 níveis no portal web

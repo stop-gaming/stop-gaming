@@ -122,7 +122,7 @@ stop-gaming/
 - [x] 开源葡文原著译本：[Como Parar de Jogar Cientificamente](books/pt/how-to-quit-gaming.md)
 - [x] 开源西文原著译本：[Cómo dejar los videojuegos científicamente](books/es/how-to-quit-gaming.md)
 - [x] 开源韩文原著译本：[과학적으로 게임 끊기: 독놀 플랜](books/ko/how-to-quit-gaming.md)
-- [x] 发布首版玩家自救 AI 导师 Skill (`quit-gaming` v1.0.1)
+- [x] 发布首版玩家自救 AI 导师 Skill (`quit-gaming` v1.0.2)
 - [ ] 推出针对沉迷儿童家长的亲子干预指导 Skill (`stop-gaming`)
 - [ ] 推出海外版英文、日文、俄文、葡文、西文与韩文 AI Coach
 - [ ] 在 [jieyouxi.com](https://www.jieyouxi.com) 与 [quitgaming.com](https://www.quitgaming.com) 上线在线交互式 16 级依赖程度自测器

@@ -124,7 +124,7 @@ stop-gaming/
 - [x] 포르투갈어 완역본 공개: [Como Parar de Jogar Cientificamente](books/pt/how-to-quit-gaming.md)
 - [x] 스페인어 완역본 공개: [Cómo dejar los videojuegos científicamente](books/es/how-to-quit-gaming.md)
 - [x] 한국어 완역본 공개: [과학적으로 게임 끊기: 독놀 플랜](books/ko/how-to-quit-gaming.md)
-- [x] 게이머용 AI 멘토 스킬 초판 릴리스 (`quit-gaming` v1.0.1)
+- [x] 게이머용 AI 멘토 스킬 초판 릴리스 (`quit-gaming` v1.0.2)
 - [ ] 학부모용 자녀 개입 전문 스킬 릴리스 (`stop-gaming`)
 - [ ] 다국어 전용 프롬프트 및 지식베이스 패키지 최적화
 - [ ] 웹 포털 인터랙티브 16단계 자가 진단 및 득실 분석 계산기 구축

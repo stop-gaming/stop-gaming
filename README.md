@@ -118,7 +118,7 @@ Our framework quantifies gaming dependency based on weekly gaming hours:
 ## 🤝 Roadmap
 
 - [x] Open-source Chinese book: 《科学地戒游戏——毒玩计划》
-- [x] Release Player Detox Coach Skill (`quit-gaming` v1.0.1) for WorkBuddy
+- [x] Release Player Detox Coach Skill (`quit-gaming` v1.0.2) for WorkBuddy
 - [x] English translation of full theoretical treatise ([books/en/how-to-quit-gaming.md](books/en/how-to-quit-gaming.md))
 - [x] Japanese translation of full theoretical treatise ([books/ja/how-to-quit-gaming.md](books/ja/how-to-quit-gaming.md))
 - [x] Russian translation of full theoretical treatise ([books/ru/how-to-quit-gaming.md](books/ru/how-to-quit-gaming.md))

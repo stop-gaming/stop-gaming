@@ -5,7 +5,7 @@ display_name_en: Scientific Gaming Detox - Toxic Gaming Plan
 description: 专为中国游戏玩家与家长量身定制的科学戒游戏与生活重塑导师。完整集成张健原著《科学地戒游戏——毒玩计划》与“制毒机”智读计法（害伊只戒一季度，读书赚钱恋爱）。提供玩游戏失调症16级量化评估、利弊分析表、控游戏智囊团搭建、急性冲动阻断与原著章节实操指引。
 description_zh: 专为中国游戏玩家与家长量身定制的科学戒游戏助手，基于张健老师“毒玩计划”（“制毒机”智读计法：自律、他律、计划三管齐下），提供成瘾评估、戒断干预、现实替代方案与防复发支持。
 description_en: A scientific gaming detox and life rebuilding coach based on Zhang Jian's "Toxic Gaming Detox Plan" (Mastermind, Reading/Earning/Dating, Planned Gaming), providing WHO disorder grading, profit-loss matrix, and original book guidance.
-version: 1.0.1
+version: 1.0.2
 author: "张健"
 examples_zh:
   - "今天又没忍住破戒超时了，心里很自责，该怎么调整？"
