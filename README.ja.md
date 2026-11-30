@@ -130,7 +130,7 @@ stop-gaming/
 - [x] ポルトガル語翻訳版の全文公開（[Como Parar de Jogar Cientificamente](books/pt/how-to-quit-gaming.md)）
 - [x] スペイン語翻訳版の全文公開（[Cómo dejar los videojuegos científicamente](books/es/how-to-quit-gaming.md)）
 - [x] 韓国語翻訳版の全文公開（[과학적으로 게임 끊기: 독놀 플랜](books/ko/how-to-quit-gaming.md)）
-- [x] プレイヤー自救用 AI コーチ・スキル（`quit-gaming` v1.0.2）のリリース
+- [x] プレイヤー自救用 AI コーチ・スキル（`quit-gaming` v1.0.3）のリリース
 - [ ] 保護者向けゲーム依存介入スキル（`stop-gaming`）のリリース
 - [ ] 海外向け英語版・日本語版・ロシア語版・ポルトガル語版・スペイン語版・韓国語版 AI Coach の最適化
 - [ ] [jieyouxi.com](https://www.jieyouxi.com) および [quitgaming.com](https://www.quitgaming.com) 上でのインタラクティブ16段階依存度診断ツールの公開
