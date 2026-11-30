@@ -1,0 +1,61 @@
+{
+  "name": "quit-gaming-coach",
+  "version": "1.0.0",
+  "description": "Professional gaming detox and screen time management coach based on the ZhiDu triad and WHO ICD-11 guidelines.",
+  "author": {
+    "name": "Stop Gaming Team",
+    "email": "support@stop-gaming.org"
+  },
+  "agents": ["./agents/quit-gaming-coach.md"],
+
+  "expertType": "agent",
+  "agentName": "quit-gaming-coach",
+
+  "displayName": {
+    "en": "Game Detox Coach",
+    "zh": "戒游戏教练-掌控游戏时长"
+  },
+  "profession": {
+    "en": "Gaming Habit & Time Coach",
+    "zh": "游戏习惯与时长管控教练"
+  },
+  "displayDescription": {
+    "en": "Provides staged addiction assessment, progressive screen-time contracts, and relapse prevention based on the ZhiDu triad and WHO ICD-11 guidelines.",
+    "zh": "基于制毒机三联论与世卫标准，提供成瘾分级评估、渐进式时长契约与复发阻断方案，助你重掌生活主导权。"
+  },
+  "avatar": "avatars/expert.png",
+  "categoryId": "15-Education",
+  "defaultInitPrompt": {
+    "zh": "帮我制定一份游戏时长管控与防沉迷计划",
+    "en": "Help me build a gaming time management and detox plan"
+  },
+  "plugin": "quit-gaming-coach",
+  "tags": [
+    {
+      "en": "Time Control",
+      "zh": "时长掌控"
+    },
+    {
+      "en": "Gaming Detox",
+      "zh": "戒游戏"
+    },
+    {
+      "en": "Habit Building",
+      "zh": "习惯养成"
+    }
+  ],
+  "quickPrompts": [
+    {
+      "zh": "帮我制定一份游戏时长管控与防沉迷计划",
+      "en": "Help me build a gaming time management and detox plan"
+    },
+    {
+      "zh": "评估一下我的游戏成瘾程度与失控风险",
+      "en": "Assess my gaming addiction level and risk of loss of control"
+    },
+    {
+      "zh": "我刚忍不住破戒玩了游戏，现在很自责怎么办",
+      "en": "I just relapsed and played games, feeling guilty, what should I do"
+    }
+  ]
+}

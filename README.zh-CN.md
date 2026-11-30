@@ -76,15 +76,30 @@ stop-gaming/
 │   │   ├── references/         # 利弊分析、替代活动、复发应对协议
 │   │   └── templates/          # 16级评测表、5分钟急救卡、每日打卡
 │   └── stop-gaming/            # [家长救助版] 戒游戏家长助手 (Roadmap)
+├── experts/                    # WorkBuddy 专属专家 (Agents)
+│   └── quit-gaming-coach/      # 「戒游戏教练-掌控游戏时长」
+│       ├── .codebuddy-plugin/  # plugin.json 专家元数据与快捷提示词
+│       ├── avatars/            # 专家 512x512 高清头像
+│       ├── agents/             # quit-gaming-coach.md 专家角色定义与干预工作流
+│       └── README.md           # 专家介绍与接入说明
 └── tools/                      # 构建与打包脚本
-    └── package-skills.sh       # WorkBuddy Skill 一键打包脚本
+    ├── package-skills.sh       # WorkBuddy Skill 一键打包脚本
+    └── package-experts.sh      # WorkBuddy 专家一键打包脚本
 ```
 
 ---
 
-## 🚀 快速上手：部署 AI 戒断导师
+## 🚀 快速上手：部署 AI 戒断导师与专家
 
-### 1. 在腾讯 WorkBuddy 中使用（推荐）
+### 1. 在腾讯 WorkBuddy 部署「专家」(Expert)
+1. 执行打包脚本生成最新的专家发行包：
+   ```bash
+   ./tools/package-experts.sh quit-gaming-coach
+   ```
+2. 打开 [WorkBuddy 开放平台](https://open.workbuddy.cn) -> **专家** -> **创建专家**；
+3. 上传生成的 `experts/dist/quit-gaming-coach.zip` 包即可完成部署与审核。用户在客户端「专家中心」点击即可一键召唤开启长程教练会话。
+
+### 2. 在腾讯 WorkBuddy 部署「技能」(Skill)
 1. 执行打包脚本生成最新的 Skill 发行包：
    ```bash
    ./tools/package-skills.sh quit-gaming
@@ -92,8 +107,8 @@ stop-gaming/
 2. 打开 [WorkBuddy 开放平台](https://open.workbuddy.cn) -> **技能管理** -> **新建技能**；
 3. 上传生成的 `skills/dist/quit-gaming.zip` 包即可完成部署与审核。
 
-### 2. 在其他大模型平台（Claude / Cursor / Coze / Dify）
-- 直接将 `skills/quit-gaming/SKILL.md` 的内容填入 Agent 的 System Prompt；
+### 3. 在其他大模型平台（Claude / Cursor / Coze / Dify）
+- 直接将 `skills/quit-gaming/SKILL.md` 或 `experts/quit-gaming-coach/agents/quit-gaming-coach.md` 的内容填入 Agent 的 System Prompt；
 - 将 `skills/quit-gaming/references/` 与 `books/zh/how-to-quit-gaming.md` 作为知识库文件挂载。
 
 ---
@@ -123,6 +138,7 @@ stop-gaming/
 - [x] 开源西文原著译本：[Cómo dejar los videojuegos científicamente](books/es/how-to-quit-gaming.md)
 - [x] 开源韩文原著译本：[과학적으로 게임 끊기: 독놀 플랜](books/ko/how-to-quit-gaming.md)
 - [x] 发布首版玩家自救 AI 导师 Skill (`quit-gaming` v1.0.3)
+- [x] 发布 WorkBuddy 专属专家：「戒游戏教练-掌控游戏时长」 (`quit-gaming-coach` v1.0.0)
 - [ ] 推出针对沉迷儿童家长的亲子干预指导 Skill (`stop-gaming`)
 - [ ] 推出海外版英文、日文、俄文、葡文、西文与韩文 AI Coach
 - [ ] 在 [jieyouxi.com](https://www.jieyouxi.com) 与 [quitgaming.com](https://www.quitgaming.com) 上线在线交互式 16 级依赖程度自测器
